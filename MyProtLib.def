@@ -1,0 +1,5 @@
+LIBRARY "MyProtLib.dll"
+EXPORTS
+; int __cdecl xcheckFunc(int)
+?xcheckFunc@@YAHH@Z=MyProtLih.?xcheckFunc@@YAHH@Z
+checkLicence=altCheckLicence
